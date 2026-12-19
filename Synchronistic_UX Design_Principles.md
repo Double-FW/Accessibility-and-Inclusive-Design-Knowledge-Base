@@ -16,6 +16,8 @@ use_case:
 
 # Synchronistic Design Principles
 
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-14](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/synchronistic-design/aligning-promise-intention-and-experience.md), [DT-23](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/alignment-and-routing/synchronistic-operating-cycle.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
+
 ## A human-centred framework for aligning brand, product and experience
 
 ## Purpose
@@ -111,9 +113,9 @@ An equivalent experience should provide a comparable:
 - demand on time and effort;
 - likelihood of success.
 
-An alternative is not necessarily equivalent, it can also be comparable. “You can call us instead” may make a task technically possible, but it is not comparable if the main route is private and available at any time.
+An alternative can be compared, but equivalence must be demonstrated for the intended outcome and relevant context. “You can call us instead” may make a task technically possible, but it may not offer equivalent outcomes if the main route is private and available at any time. State the dimensions, criteria, context and evidence before concluding equivalence.
 
-Reaching the same administrative endpoint does not prove equivalence of experience, which is why quantitative satisfaction scores that can be filtered by different disability demographics are so important.
+Reaching the same administrative endpoint does not prove equivalence of experience. Quantitative satisfaction scores segmented by relevant functional needs or appropriately collected disability demographics are important alongside outcomes, time and effort, agency, privacy and other relevant evidence. Satisfaction alone does not establish equivalence.
 
 **Ask:** Does the alternative preserve what matters, or does it merely make completion possible?
 
@@ -180,7 +182,7 @@ Specialist teams remain necessary. The aim is not to remove their distinct exper
 
 Task completion, technical conformance and satisfaction scores are useful. None tells the whole story.
 
-A person may complete a task while experiencing unnecessary effort, uncertainty or loss of independence. A product may meet defined technical requirements while failing to provide a comparable functional and emotional experience.
+A person may complete a task while experiencing unnecessary effort, uncertainty or loss of independence. A product may meet defined technical requirements while failing to provide an equivalent functional and emotional experience.
 
 Look for the points at which people:
 
@@ -240,7 +242,7 @@ Inclusive design runs through all three levels. It is not a final review stage o
 
 ## A working proposition
 
-> **Synchronistic design does not make people conform to a perfectly designed flow. It keeps the organisation, product and interaction in step with the person—even when that person pauses or changes their mind. When it comes to user experience expectations, the customer is always right.
+> **Synchronistic design does not make people conform to a perfectly designed flow. It keeps the organisation, product and interaction in step with the person—even when that person pauses or changes their mind. People’s expectations and experiences must inform design; satisfaction is one important dimension of quality, not the sole measure.**
 
 The aim is not to make every experience identical. Nor is it to anticipate every possible human situation.
 

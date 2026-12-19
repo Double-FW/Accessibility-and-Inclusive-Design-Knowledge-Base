@@ -41,9 +41,13 @@ entities:
 
 # Mobile First UX Accessibility Principles, Design Requirements and Testing Approaches
 
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-06](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md), [DT-11](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/content-and-information/meaning-structure-and-reading.md), [DT-12](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/interaction-and-usability/interaction-controls-and-recovery.md), [DT-16](https://github.com/Double-FW/Design_Thinking/blob/main/applications/web-and-mobile/experience-application.md), [DT-19](https://github.com/Double-FW/Design_Thinking/blob/main/applications/immersive-and-spatial-experiences/experience-application.md), [DT-27](https://github.com/Double-FW/Design_Thinking/blob/main/playbooks/design-execution/design-brief-and-review.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
+
 ---
 
 ## Foundational Principles
+
+**Scope of requirements:** The original “must”, “must not” and “should” labels below indicate design protection and test intent. Establish the applicable standard, platform, contract and exact conditions before using them as external requirements. Preserve essential meaning and action through appropriate supported modes; this does not require every available modality simultaneously. A test or warning alone does not establish safety, conformance or equivalent experience.
 
 Accessible mobile applications and websites must be designed and developed using approaches that ensure compatibility, predictability, and inclusivity across different user needs and technologies.
 
@@ -57,7 +61,7 @@ Standard interface controls inherently include accessibility semantics, behaviou
 All functionality and content must work alongside native accessibility features rather than overriding or disabling them. Users may rely on multiple accessibility features simultaneously, and systems must support this flexibility.
 
 ### Support multiple modes of interaction  
-Users must be able to interact with content using different input methods, including touch, keyboard, voice, and assistive technologies. No single method should be required to complete an action.
+Users must be able to interact with essential content and actions through appropriate supported input methods, such as touch, keyboard, voice and assistive technologies, where one method would introduce an incidental barrier. Preserve modality choice and relevant binding requirements.
 
 ---
 
@@ -309,7 +313,7 @@ Provide settings for difficulty, speed, visual and audio preferences.
 ---
 
 ### Flicker (must not)  
-Content must not flash more than three times per second.
+Avoid hazardous flashing; the source threshold of more than three flashes per second is a flag for assessment, not a complete safety criterion. Evaluate the full applicable technical safety conditions.
 
 **Approach**  
 Avoid visual patterns that may trigger adverse reactions.
@@ -319,7 +323,7 @@ Avoid visual patterns that may trigger adverse reactions.
 - Measure frequency  
 
 **Outcome**  
-- Content is safe or includes warnings and controls  
+- Flashing content is assessed against applicable safety criteria; warnings and controls do not establish safety or replace an applicable limit. Do not expose participants to known hazardous stimuli.  
 
 ---
 
