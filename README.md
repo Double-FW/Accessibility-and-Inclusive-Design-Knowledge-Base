@@ -27,6 +27,16 @@ conceptual_entities:
 
 # Accessibility and Inclusive Design Knowledge Base
 
+## Relationship with Design Thinking
+
+[Design Thinking](https://github.com/Double-FW/Design_Thinking) brings together the design knowledge from this and four related Double FW repositories. Its [nineteen editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) set the agreed direction; its consolidated guidance remains draft for review until explicitly approved. This repository retains its standalone role and existing publication routes. Once the relevant consolidated guidance is approved, prefer it for current general design decisions; retain this repository for its original sources and specialist context. Preserve version-pinned provenance and do not count duplicated material as independent evidence.
+
+Related consolidated guides (review only):
+
+- [Synchronistic Design](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/synchronistic-design/aligning-promise-intention-and-experience.md)
+- [Multimodal design and mobile protection](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md)
+- [Measurement and evidence](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/measurement/meaningful-measurement.md)
+
 This repository is a design-focused collection of articles, principles and practical guidance about accessibility, inclusive interaction, user experience, evidence and design governance. It supports people and AI systems involved in generating, evaluating, testing or managing designs and design processes.
 
 ## Scope
