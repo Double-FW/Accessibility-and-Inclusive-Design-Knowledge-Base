@@ -1,8 +1,8 @@
 ---
 title: "Agent Guide to the Accessibility and Inclusive Design Knowledge Base"
-version: "1.1.2"
+version: "1.2.0"
 author: "Double FW; material by Gareth Ford Williams"
-date: "2026-11-20"
+date: "2026-12-19"
 license: "MIT"
 language: "en-GB"
 repository: "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base"
@@ -15,7 +15,7 @@ use_case:
   - "retrieval_augmented_generation"
   - "ai_assisted_design_workflows"
 schema_version: "1.1"
-source_commit: "de2b8d41060d7049001c4b91c8de6226900705ea"
+source_commit: "cc6192724ae9b43818c53fce6bc128e695f9ec1e"
 source_scope: "Seven design-focused articles and LICENSE at source_commit; README.md is current navigation context and is not source-hash-bound"
 external_sources_consulted: true
 external_source_check_scope: "Reference maintenance only: author-published 2021 article locations, W3C caption guidance and Ofcom BBC-reference routing; direct BBC retrieval restricted; article claims not independently revalidated"
@@ -32,7 +32,7 @@ conceptual_entities:
   escalation: "An unresolved material design, evidence, privacy or governance issue referred to an accountable human with a recorded disposition."
 review:
   status: "draft_pending_maintainer_review"
-  prepared_on: "2026-11-20"
+  prepared_on: "2026-12-19"
   approved_by: null
   approved_on: null
   review_due: null
@@ -41,6 +41,10 @@ review:
   automation_trust: "advisory_only_until_approved_and_configured"
   triggers: [source_change, source_addition, source_removal, rule_change, schema_change, material_incident, review_due]
 changelog:
+  - version: "1.2.0"
+    date: "2026-12-19"
+    change: "Aligned S04 and S06 with agreed Design Thinking editorial decisions; preserved advisory rule meanings, refreshed source hashes and added review-only routing."
+    review_status: "draft_pending_maintainer_review"
   - version: "1.1.2"
     date: "2026-11-20"
     change: "Repaired S01 article and caption source routes; distinguished author-published versions, separately authored W3C guidance and restricted BBC retrieval; refreshed snapshot/hash. Catalogue and R01-R11 meanings unchanged. Approval remains pending."
@@ -56,6 +60,18 @@ changelog:
 ---
 
 # Agent instructions
+
+## Relationship with Design Thinking
+
+[Design Thinking](https://github.com/Double-FW/Design_Thinking) brings together the design knowledge from this and four related Double FW repositories. Its [nineteen editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) set the agreed direction; its consolidated guidance remains draft for review until explicitly approved. This repository retains its standalone role and existing publication routes. Once the relevant consolidated guidance is approved, prefer it for current general design decisions; retain this repository for its original sources and specialist context. Preserve version-pinned provenance and do not count duplicated material as independent evidence.
+
+Related consolidated guides (review only):
+
+- [Synchronistic Design](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/synchronistic-design/aligning-promise-intention-and-experience.md)
+- [Multimodal design and mobile protection](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md)
+- [Measurement and evidence](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/measurement/meaningful-measurement.md)
+
+For agent and retrieval use: check the current approval state and scope; do not mix review drafts or historical sources into approved production retrieval. Respect the [Terminology and Principles](https://github.com/Double-FW/Terminology-and-Principles) authority and terminology framework, independent specialist owners and actual delegated decision rights. Keep emotional, functional and technical quality distinct and complementary. Compare defined dimensions; establish equivalence only with appropriate scoped evidence. Autonomy is the ability to make and control choices; independence concerns doing something without help. Chosen assistance can preserve autonomy. Algorithmic or simulated opinions are not new human evidence. A data-driven collective persona can express actual, adequately covered research results, with segment context, uncertainty and privacy safeguards; it cannot independently verify a new experience. No authority to publish, change services or accept risk is granted by this alignment.
 
 Use this knowledge base to generate, inspect, test and govern product, service and interaction designs. Identify barriers, clarify intended outcomes, compare alternatives, plan research, draft observable requirements and support accountable decisions. Preserve the distinction between accessibility, UX and inclusion. Equivalent experience does not require identical interaction; it requires preserving essential value, information, agency, privacy, dignity and reasonable effort.
 
@@ -203,7 +219,7 @@ A later commit that changes only `AGENTS.md` need not change the article source 
 ### Source limitations to preserve
 
 - S06 completeness repair (20 November 2026): four paragraphs under platform/web standards, standard controls, platform accessibility and media alternatives were restored verbatim from original upload `6c57dc4cf5af05baef14633541643a6f9c51c1dd`. R05/R06/R11 and the design/validation routes remain advisory; this restoration adds no verified standards mapping, approval or product-test result.
-- S06 includes a flicker prohibition whose outcome also mentions warnings and controls. Do not interpret the outcome as permission to disregard the prohibition. Its contrast and target-size guidance lacks precise acceptance thresholds. Do not invent a standards mapping or fill thresholds from memory; escalate the gap under R11.
+- S06 now makes explicit that a frequency flag is not a complete safety criterion and warnings and controls cannot establish safety or replace an applicable limit. Its contrast and target-size guidance lacks precise acceptance thresholds. Do not invent a standards mapping or fill thresholds from memory; escalate the gap under R11.
 - S07 recommends socioeconomic segmentation and inclusion quotas but provides no quota values. Read it with S01–S02 on privacy, necessity and safe reporting. Do not infer income, diagnosis or identity from behaviour.
 - S01 reference maintenance (20 November 2026) changes source routes and evidence-access qualifications only. The catalogue remains applicable and R01–R11 retain their existing meanings. These bounded link checks do not change the repository-only operating mode below, establish current legal/statistical claims or grant operational approval.
 - The articles call for current standards and legal evidence in compliance decisions. This guide's source mode is repository-only: record the evidence gap and request authoritative sources; do not silently supplement it with model knowledge.
@@ -553,6 +569,7 @@ When adding, removing or changing an article, update the source catalogue, rule 
 
 | Version | Date | Change | Review status |
 | --- | --- | --- | --- |
+| 1.2.0 | 2026-12-19 | Targeted S04 and S06 editorial alignment; source snapshot and hashes refreshed, rules remain advisory. | Draft; maintainer approval and deployment configuration outstanding. |
 | 1.1.2 | 2026-11-20 | Repaired S01 external reference routes, recorded bounded external link checks and refreshed the source snapshot/hash; rule meanings unchanged. | Draft; maintainer approval and deployment configuration outstanding. |
 | 1.1.1 | 2026-11-20 | Restored four S06 paragraphs from the original uploaded file; refreshed all eight manifest hashes and checked affected rule references. | Draft; maintainer approval and deployment configuration outstanding. |
 | 1.1.0 | 2026-10-14 | Refocused on design and design processes; removed employment source, routing and rule; refreshed contracts, examples, observability, source snapshot and README. | Draft; maintainer approval and deployment configuration outstanding. |
@@ -568,9 +585,9 @@ Hashes cover exact source bytes at `source_commit`. They establish correspondenc
 source_manifest:
   "Accessibility Is Not Always Equal.md": "5df5d7ea80f8994e4c8b21c60b5584a5559c5aeda6b7acba0a3c83a16b35d54c"
   "LICENSE": "7ef02bc0b6ba376de57be5f27784eef23df6a74068a4a2a172f95ba2c605b7af"
-  "Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md": "2aa5e0ba037f5800ef03673d6beea9f3eefd9cac7c926d7d5833711219df92bb"
+  "Mobile First Accessibility Principles, Design Requirements and Testing Approaches.md": "e4d5ff80dcc7e9caded6f4b1627d6a6ac4553286250ab38a6f6569b046092140"
   "Stop_Counting_Start_Designing_Rethinking_Accessibility_Metrics.md": "e058869d40d6aa13e6006ebb8b7d7bb89bbba8bf6cc494b5437755c69fb4c904"
-  "Synchronistic_UX Design_Principles.md": "3326a23b2cfc78c0d7a000ff1f7a9b7f16bb70b723d9202e7670f9cd80f4aa49"
+  "Synchronistic_UX Design_Principles.md": "4feb6b9e3526da15bf3df7473a0e33d7a0209803c68a45853b91ec4cdef8ffcd"
   "The_Synchronicity_of_Good_Experience.md": "cd26d820038ba50e3a828382b5cc87bf426d227f281fcb0fa71c006c8c975ab5"
   "UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md": "3a48b1f4911feb26ac4ce053ac381c1086ca8a448df77b67c8394adcbd26a0dc"
   "When_WCAG_Is_Not_Enough_Dark_Patterns_and_Interaction-Based_Exclusion.md": "650c7514795fc2700b4e30e0790a28fb7c9e33766ca11b53fab72c2249b9d7ae"
